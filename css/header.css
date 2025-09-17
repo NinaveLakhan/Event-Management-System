@@ -1,0 +1,23 @@
+.site-header-menu {
+    background-color: #b99f9f; /* Specify your desired background color */
+    background: linear-gradient(to left, #ea9c9c, #000000, #86767600); /* Example gradient from red to green to blue */
+}
+
+/* Set the font color for navbar links */
+.site-header-menu-inner .container .site-branding a,
+.site-header-menu-inner .container .site-branding a:hover,
+.site-header-menu-inner .container .site-branding a:focus,
+.site-header-menu-inner .container .ttm-header-icons a,
+.site-header-menu-inner .container .ttm-header-icons a:hover,
+.site-header-menu-inner .container .ttm-header-icons a:focus {
+    color: #ffffff; /* Set your desired font color here */
+}
+
+/* Set the font color for navbar links in cart icon */
+.ttm-header-cart-link a,
+.ttm-header-cart-link a:hover,
+.ttm-header-cart-link a:focus {
+    color: #ffffff; /* Set your desired font color here */
+} 
+
+
